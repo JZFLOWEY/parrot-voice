@@ -1,0 +1,22 @@
+# Runtime user data, cached voices, and downloaded third-party drivers
+data/
+
+# Compiled binaries & generated icon (rebuilt by build.ps1)
+*.exe
+*.pdb
+parrot.ico
+
+# Temporary audio / archive / log artifacts
+*.wav
+*.mp3
+*.amr
+*.silk
+*.zip
+*.log
+
+# Editor / OS clutter
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
